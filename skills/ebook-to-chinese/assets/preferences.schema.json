@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "chinese",
+    "confirmed_error",
+    "ambiguous",
+    "prose",
+    "paragraphs",
+    "source_terms",
+    "notes",
+    "evidence",
+    "cover",
+    "front_matter"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "chinese": {
+      "type": "string",
+      "enum": [
+        "简体",
+        "繁体"
+      ]
+    },
+    "confirmed_error": {
+      "type": "string",
+      "enum": [
+        "revise",
+        "annotate"
+      ]
+    },
+    "ambiguous": {
+      "type": "string",
+      "enum": [
+        "keep",
+        "flag"
+      ]
+    },
+    "prose": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "smooth"
+      ]
+    },
+    "paragraphs": {
+      "type": "string",
+      "enum": [
+        "retain",
+        "regroup"
+      ]
+    },
+    "source_terms": {
+      "type": "string",
+      "enum": [
+        "retain",
+        "key",
+        "none"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "enum": [
+        "inline",
+        "end"
+      ]
+    },
+    "evidence": {
+      "type": "string",
+      "enum": [
+        "keyword",
+        "explain"
+      ]
+    },
+    "cover": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "restore"
+      ]
+    },
+    "front_matter": {
+      "type": "string",
+      "enum": [
+        "retain",
+        "selection"
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# Source-only repository. Keep books and runtime output elsewhere.
+*
+!*/
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/README.zh-CN.md
+!/LICENSE
+!/CONTRIBUTING.md
+!/CHANGELOG.md
+!/.github/workflows/check.yml
+!/evals/README.md
+!/tests/test_*.py
+!/skills/ebook-to-chinese/SKILL.md
+!/skills/ebook-to-chinese/agents/openai.yaml
+!/skills/ebook-to-chinese/references/*.md
+!/skills/ebook-to-chinese/scripts/*.py
+!/skills/ebook-to-chinese/assets/default.json
+!/skills/ebook-to-chinese/assets/alternative.json
+!/skills/ebook-to-chinese/assets/preferences.schema.json
+__pycache__/
+.venv/
+private/
+local/
+books/
+outputs/
+work/

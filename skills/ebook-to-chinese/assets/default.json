@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "chinese": "简体",
+  "confirmed_error": "revise",
+  "ambiguous": "keep",
+  "prose": "preserve",
+  "paragraphs": "retain",
+  "source_terms": "retain",
+  "notes": "inline",
+  "evidence": "keyword",
+  "cover": "restore",
+  "front_matter": "retain"
+}

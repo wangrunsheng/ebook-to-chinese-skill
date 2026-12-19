@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ebook to Chinese · 外文电子书汉译与校勘"
+  short_description: "翻译外文原著，对照原作校勘已有中译本，制作并检查中文 EPUB"
+  default_prompt: "用 $ebook-to-chinese 处理我提供的外文书和中文材料，按本次指定范围执行并说明核查结果。"

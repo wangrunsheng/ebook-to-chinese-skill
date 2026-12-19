@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "chinese": "繁体",
+  "confirmed_error": "annotate",
+  "ambiguous": "flag",
+  "prose": "smooth",
+  "paragraphs": "regroup",
+  "source_terms": "key",
+  "notes": "end",
+  "evidence": "explain",
+  "cover": "preserve",
+  "front_matter": "selection"
+}
